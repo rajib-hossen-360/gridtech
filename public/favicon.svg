@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="gtFavAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#98F6FB" />
+      <stop offset="100%" stop-color="#92FAD5" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#1F2323" />
+  <rect x="3" y="3" width="58" height="58" rx="15" stroke="#98F6FB" stroke-opacity="0.24" stroke-width="1.5" />
+  <!-- Geometric 4x4 Grid "G" -->
+  <rect x="14" y="14" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="23.5" y="14" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="33" y="14" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="42.5" y="14" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="14" y="23.5" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="14" y="33" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="33" y="33" width="7.5" height="7.5" rx="1.8" fill="url(#gtFavAccent)" />
+  <rect x="42.5" y="33" width="7.5" height="7.5" rx="1.8" fill="url(#gtFavAccent)" />
+  <rect x="14" y="42.5" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="23.5" y="42.5" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="33" y="42.5" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+  <rect x="42.5" y="42.5" width="7.5" height="7.5" rx="1.8" fill="#FFFFFF" />
+</svg>
